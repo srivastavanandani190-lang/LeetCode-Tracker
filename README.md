@@ -614,6 +614,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -672,6 +673,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
