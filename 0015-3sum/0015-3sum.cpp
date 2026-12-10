@@ -1,10 +1,13 @@
+
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        vector<vector<int>> ans;
-        sort(nums.begin(), nums.end());
+        vector<vector<int>> result;
 
         int n = nums.size();
+
+        // Sort the array
+        sort(nums.begin(), nums.end());
 
         for (int i = 0; i < n - 2; i++) {
 
@@ -15,31 +18,44 @@ public:
             int left = i + 1;
             int right = n - 1;
 
+            int sum = -nums[i];
+
             while (left < right) {
-                int sum = nums[i] + nums[left] + nums[right];
 
-                if (sum == 0) {
-                    ans.push_back({nums[i], nums[left], nums[right]});
+                int s = nums[left] + nums[right];
 
-                    // Skip duplicates
-                    while (left < right && nums[left] == nums[left + 1])
-                        left++;
+                if (s == sum) {
 
-                    while (left < right && nums[right] == nums[right - 1])
-                        right--;
+                    result.push_back({
+                        nums[i], nums[left], nums[right]
+                    });
 
                     left++;
                     right--;
+
+                    // Skip duplicate left elements
+                    while (left < right &&
+                           nums[left] == nums[left - 1]) {
+                        left++;
+                    }
+
+                    // Skip duplicate right elements
+                    while (left < right &&
+                           nums[right] == nums[right + 1]) {
+                        right--;
+                    }
                 }
-                else if (sum < 0) {
+
+                else if (s < sum) {
                     left++;
                 }
+
                 else {
                     right--;
                 }
             }
         }
 
-        return ans;
+        return result;
     }
 };
