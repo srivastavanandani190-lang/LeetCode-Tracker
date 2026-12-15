@@ -142,6 +142,7 @@
 | [1254-number-of-closed-islands](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -235,6 +236,7 @@
 | [1254-number-of-closed-islands](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Database
 | Problem Name | Difficulty |
@@ -442,6 +444,7 @@
 | [1848-minimum-distance-to-the-target-element](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2057-smallest-index-with-equal-value](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -554,6 +557,7 @@
 | [1254-number-of-closed-islands](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2965-find-missing-and-repeated-values](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2965-find-missing-and-repeated-values/) | Easy |
