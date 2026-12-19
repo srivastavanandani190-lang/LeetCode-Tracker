@@ -1,15 +1,14 @@
 class Solution {
 public:
-    int maxSubArray(vector<int>& arr) {
-       int maximum=INT_MIN;
-      int prefix=0;
-      for(int i=0;i<arr.size();i++){
-          prefix+=arr[i];
-          maximum=max(maximum,prefix);
-          if(prefix<0){
-              prefix=0;
-          }
-      }
-      return maximum;
+    int maxSubArray(vector<int>& nums) {
+        int currentSum = nums[0];
+        int maxSum = nums[0];
+
+        for (int i = 1; i < nums.size(); i++) {
+            currentSum = max(nums[i], currentSum + nums[i]);
+            maxSum = max(maxSum, currentSum);
+        }
+
+        return maxSum;
     }
 };
