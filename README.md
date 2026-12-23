@@ -641,6 +641,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -763,6 +764,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2395-find-subarrays-with-equal-sum](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2395-find-subarrays-with-equal-sum/) | Easy |
@@ -860,6 +862,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
