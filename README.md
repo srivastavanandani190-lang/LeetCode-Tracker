@@ -138,6 +138,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -215,6 +216,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0461-hamming-distance](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0461-hamming-distance/) | Easy |
 | [0476-number-complement](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0476-number-complement/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0693-binary-number-with-alternating-bits](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -231,6 +233,7 @@
 | [0226-invert-binary-tree](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0226-invert-binary-tree/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0404-sum-of-left-leaves](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -318,6 +321,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0504-base-7](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0504-base-7/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0812-largest-triangle-area](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0812-largest-triangle-area/) | Easy |
 | [0836-rectangle-overlap](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0836-rectangle-overlap/) | Easy |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
