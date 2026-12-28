@@ -517,6 +517,7 @@
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1051,6 +1052,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
