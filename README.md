@@ -184,6 +184,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0222-count-complete-tree-nodes/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0367-valid-perfect-square/) | Easy |
@@ -1236,4 +1237,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
