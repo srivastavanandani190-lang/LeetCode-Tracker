@@ -1,28 +1,15 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector<int> v;
-        int res = -1;
-        int smax = -1;
-
-       
-        for (int i = 0; i < s.size(); i++) {
-            if (s[i] >= '0' && s[i] <= '9') {
-                v.push_back(s[i] - '0');   
+        vector<int>ans;
+        for(int i=0;i<s.size();i++){
+            if(s[i]=='0'||s[i]=='1'||s[i]=='2'||s[i]=='3'||s[i]=='4'||s[i]=='5'||s[i]=='6'||s[i]=='7'||s[i]=='8'||s[i]=='9'){
+                ans.push_back(s[i]-'0');
             }
         }
-
-      
-        for (int i = 0; i < v.size(); i++) {
-            if (v[i] > res) {
-                smax = res;
-                res = v[i];
-            }
-            else if (v[i] < res && v[i] > smax) {
-                smax = v[i];
-            }
-        }
-
-        return smax;
+        sort(ans.begin(),ans.end());
+        ans.erase(unique(ans.begin(), ans.end()), ans.end());
+        int n=ans.size()-1;
+        return n>=1?ans[n-1]:-1;
     }
 };
