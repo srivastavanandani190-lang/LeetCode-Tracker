@@ -837,6 +837,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1603-design-parking-system](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1603-design-parking-system/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
@@ -852,6 +853,7 @@
 | [0415-add-strings](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0415-add-strings/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/0867-transpose-matrix/) | Easy |
+| [1603-design-parking-system](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1603-design-parking-system/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -1186,6 +1188,7 @@
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1603-design-parking-system](https://github.com/srivastavanandani190-lang/leetcode-tracker/tree/main/1603-design-parking-system/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
